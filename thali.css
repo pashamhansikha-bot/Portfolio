@@ -1,0 +1,29 @@
+.body{
+ background-image: url("bg.jpg");   
+ background-size: cover;
+ text-align: center;
+
+}
+.container{
+    display: flex;
+    flex-direction: row;
+     background-color: rgb(189, 229, 216);
+    border-radius: 25px;
+    margin: auto;
+    max-width: 500px;
+    border: 5px;
+ 
+}
+.image-box
+{
+    height: 150px;
+    width: 150px;
+    padding: 20px;
+    border-radius: 30px;
+}
+.maincontainer{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;          
+  padding: 30px;
+}

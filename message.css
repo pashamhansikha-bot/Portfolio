@@ -1,0 +1,36 @@
+.background{
+    background-color: rgb(242, 236, 236);
+  
+}
+.box{
+    background-color: black;
+    height: 670px;
+    width: 30%;
+    border-radius: 20px;
+    margin-left: 40%;
+    
+}
+.header{
+    text-align: center;
+}
+h2{
+    color: aliceblue;
+}
+.chat{
+    background-color: rgb(23, 226, 226);
+    border-radius: 20px 20px 1px 20px;
+    width:80% ;
+ padding:2px;
+    margin-left: 20%;
+    height: 10%;
+    margin-bottom: 10px;
+}
+.chat2{
+    background-color: grey;
+width: 73%;
+padding:2px;
+border-radius: 20px 20px 20px 1px;
+height: 10%;
+
+
+}

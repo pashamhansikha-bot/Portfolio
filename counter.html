@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(to top,yellow,rgb(124, 158, 20));
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 100vh;  
+            text-align: center;
+            font-weight: bold;
+        }
+        h1{
+            color: green;
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: bold;
+            font-size: 50px;
+        }
+        label{
+            font-size: 90px;
+            font-family: 'Courier New', Courier, monospace;
+
+            font-weight: bold;
+            display: block;
+            text-align: center;
+
+        }
+        .btn{
+            padding: 10px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 20px;
+        }
+        button{
+            height: 35px;
+            width: 90px;
+            border-radius: 10px;
+            background-color: skyblue;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Counter</h1>
+    <label id="number">0</label>
+    <div class="btn">
+    <button id="raise">Raise</button>
+    <button id="clear">clear</button>
+    <button id="down">Down</button>
+    </div>
+    <p id="message"></p>
+    <script>
+      const labelValue = document.getElementById("number");
+      const rasieBtn= document.getElementById("raise");
+      const clearBtn = document.getElementById("clear");
+      const downBtn = document.getElementById("down");
+      const resulttext = document.getElementById("message");
+      let count=0;
+            rasieBtn.onclick = function(){
+              count++;
+              labelValue.textContent = count;
+              resulttext.textContent='Counter incrementation';
+              resulttext.style.color="blue";
+
+            }
+            downBtn.onclick = function(){
+                count--;
+                labelValue.textContent = count;
+                resulttext.textContent='counter Decrementation'
+            }
+            clearBtn.onclick = function(){
+                count =0;
+                labelValue.textContent = count;
+                resulttext.textContent='counter reset'
+            }
+
+    </script>
+</body>
+</html>

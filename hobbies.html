@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Coding Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #f1f3f7;
+    color:#222;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(90deg,#1e293b,#0f172a);
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:white;
+}
+
+header h1{
+    font-size:26px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px;
+    background: linear-gradient(to right,#ffffff,#e2e8f0);
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.6;
+    color:#555;
+}
+
+.hero img{
+    width:450px;
+}
+
+/* SKILLS SECTION */
+.skills{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.skills h2{
+    font-size:34px;
+    margin-bottom:40px;
+}
+
+.skill-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.skill-box{
+    background:white;
+    width:250px;
+    padding:30px 20px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+}
+
+.skill-box img{
+    width:80px;
+    margin-bottom:15px;
+}
+
+.skill-box h3{
+    margin-bottom:10px;
+}
+
+.skill-box p{
+    font-size:14px;
+    color:#555;
+    line-height:1.5;
+}
+
+/* FOOTER */
+footer{
+    background: linear-gradient(90deg,#1e293b,#0f172a);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+</head>
+<body>
+
+
+
+<section class="hero">
+    <div class="hero-text">
+        <h2> I Love Coding 💻</h2>
+        <p>
+            I am passionate about programming and web development.
+            I enjoy building creative and responsive websites.
+            I have strong knowledge in Java, HTML, CSS, and JavaScript.
+        </p>
+    </div>
+
+    <img src="image14.png" alt="Coding Image">
+</section>
+
+<section class="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="skill-box">
+            <img src="https://education.oracle.com/file/general/p-80-java.png">
+         <a href="java.html" >  <h3>Java script</h3></a>
+            <p>I have good knowledge of Java programming and object-oriented concepts.</p>
+        </div>
+
+        <div class="skill-box">
+            <img src="images15.png">
+           <a href="projects.html"> <h3>HTML</h3></a>
+            <p>I create structured and semantic webpages using HTML.</p>
+        </div>
+
+        <div class="skill-box">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
+           <a href="css.html" ><h3>CSS</h3></a>
+            <p>I design attractive and responsive layouts using CSS.</p>
+        </div>
+
+        
+
+    </div>
+</section>
+
+
+</body>
+</html>

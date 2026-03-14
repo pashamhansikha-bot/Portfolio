@@ -1,0 +1,56 @@
+body.background{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+.header{
+   background-color:#667eea ;
+   padding: 15px;
+   border-radius: 20px;
+   
+}
+h1{
+    text-align: center;
+    color: aliceblue;
+
+}
+html,body{
+    height:100%;
+margin:0;
+}
+.card-button{
+   background-color:  rgb(242, 140, 157);
+   border-radius: 50px;
+
+}
+.box{
+    margin: 30px;
+    color: #667eea;
+    background-color:#667eea;
+    width: 70%;
+    height: 90%;
+    border-radius: 20px;
+    margin-left: 20vb;
+    margin-right: 20vb;
+    margin-top: 20px;
+}
+h3{
+    color: aliceblue;
+    text-align: center;
+}
+p{
+    color: aliceblue;
+    font-size: small;
+}
+button{
+    text-align: center;
+    padding: 10px;
+}
+.group{
+    display: grid;
+  grid-template-columns: repeat(2, 1fr);
+ gap: 10px;
+  padding: 30px;
+ 
+}
+.center{
+    text-align: center;
+}
